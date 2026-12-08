@@ -27,6 +27,17 @@ C# · .NET · SQL Server · TypeScript · SCSS · Docker · Next.js · React · 
   matches on VLR.gg, so you save only the Valorant matches you want to watch. Chrome / Firefox (Zen) extension.
 - **[Lights Out](https://github.com/lucaslobasso/lights-out)** : blacks out your other monitors while a video plays
   fullscreen in the browser, with no display-switch flicker. Chrome / Firefox extension + a tiny C# / Native AOT helper.
+- **The transit family** : self-hosted apps for the Samsung TV, the browser and Windows, sharing one design
+  system ([transit-ui](https://github.com/lucaslobasso/transit-ui)) and one PIN sign-in. Docker, .NET Native AOT / Preact.
+  [Terminal](https://github.com/lucaslobasso/terminal) (a Jellyfin client) ·
+  [Tube](https://github.com/lucaslobasso/tube) (YouTube Music) ·
+  [Line](https://github.com/lucaslobasso/line) (manga) ·
+  [Route](https://github.com/lucaslobasso/route) (your files and videos) ·
+  [yt-resolver](https://github.com/lucaslobasso/yt-resolver) (the YouTube sidecar)
+- **[Dial](https://github.com/lucaslobasso/dial)** : a tray app for the DOIO 4-key + knob macropad. Pick an action per
+  tap, hold, double-tap or chord, with an on-screen display. C# / Native AOT.
+- **[Solution Explorer Plus](https://github.com/lucaslobasso/solution-explorer-plugin)** : a full-screen, keyboard-first
+  replacement for Visual Studio 2026's Solution Explorer, with Finder-style columns. VS extension, C#.
 - **And many Claude Code tools** that I use every day:
   [launcher](https://github.com/lucaslobasso/claude-launcher) ·
   [taskbar](https://github.com/lucaslobasso/claude-taskbar) ·
