@@ -31,6 +31,7 @@ C# · .NET · SQL Server · TypeScript · SCSS · Docker · Next.js · React · 
   [statusline](https://github.com/lucaslobasso/claude-statusline) ·
   [limit-revive](https://github.com/lucaslobasso/claude-limit-revive) ·
   [boxed-messages](https://github.com/lucaslobasso/claude-boxed-messages) ·
+  [actions](https://github.com/lucaslobasso/claude-actions) ·
   [language-spinner](https://github.com/lucaslobasso/claude-language-spinner)
 
 ### Find me
