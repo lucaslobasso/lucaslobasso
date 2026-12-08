@@ -25,11 +25,13 @@ C# · .NET · SQL Server · TypeScript · SCSS · Docker · Next.js · React · 
   Windows 11 desktop app run its real uninstaller, not the unfiltered Installed apps page. C# / Native AOT.
 - **[VLR Calendar](https://github.com/lucaslobasso/vlr-calendar)** : an "Add to Google Calendar" icon on single
   matches on VLR.gg, so you save only the Valorant matches you want to watch. Chrome / Firefox (Zen) extension.
+- **[Lights Out](https://github.com/lucaslobasso/lights-out)** : blacks out your other monitors while a video plays
+  fullscreen in the browser, with no display-switch flicker. Chrome / Firefox extension + a tiny C# / Native AOT helper.
 - **And many Claude Code tools** that I use every day:
   [launcher](https://github.com/lucaslobasso/claude-launcher) ·
   [taskbar](https://github.com/lucaslobasso/claude-taskbar) ·
   [statusline](https://github.com/lucaslobasso/claude-statusline) ·
-  [limit-revive](https://github.com/lucaslobasso/claude-limit-revive) ·
+  [sessions](https://github.com/lucaslobasso/claude-sessions) ·
   [boxed-messages](https://github.com/lucaslobasso/claude-boxed-messages) ·
   [actions](https://github.com/lucaslobasso/claude-actions) ·
   [language-spinner](https://github.com/lucaslobasso/claude-language-spinner)
